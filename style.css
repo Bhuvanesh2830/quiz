@@ -1,0 +1,63 @@
+*{
+    font-family: sans-serif;
+    box-sizing: border-box;
+
+}
+
+body{
+    background-color: rgb(41, 20, 132);
+}
+.app{
+     background-color: white;
+     width: 560px;
+     padding: 20px;
+     border-radius: 15px;
+     margin-top: 80px;
+
+}
+
+.app h1{
+    font-size: 30px;
+    font-weight: 800;
+    text-align: center;
+}
+button{
+    background-color: white;
+    width: 400px;
+    height: 50px;
+    border-radius: 15px;
+    margin-top: 15px;
+    text-align: left;
+    border: solid 2px;
+    border-color: black;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 700;
+}
+button:hover:not([disabled]){
+    background-color: black;
+    color: white;
+}
+button.disabled{
+    cursor: no-drop;
+}
+#nxtbtn{
+      background-color: rgb(41, 20, 132);
+      color: white;
+      border-radius: 10px;
+      width: 180px;
+      height: 30px;
+      text-align: center;
+      display: none;
+      
+
+}
+
+.correct{
+    background-color: rgb(30, 213, 30);
+    color: white;
+}
+.incorrect{
+    background-color: rgb(190, 11, 11);
+    color: white;
+}
